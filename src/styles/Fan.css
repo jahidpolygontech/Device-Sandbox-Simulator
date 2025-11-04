@@ -1,0 +1,123 @@
+.fan-visual {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+  background: linear-gradient(to bottom, #f8f9fa 0%, #e9ecef 100%);
+  position: relative;
+  min-height: 200px;
+}
+
+.fan-mount {
+  width: 60px;
+  height: 15px;
+  background: linear-gradient(to bottom, #555 0%, #333 100%);
+  border-radius: 8px 8px 0 0;
+  position: relative;
+  z-index: 3;
+}
+
+.fan-mount::before {
+  content: '';
+  position: absolute;
+  top: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 4px;
+  height: 15px;
+  background: #333;
+}
+
+.fan-blades {
+  width: 120px;
+  height: 120px;
+  position: relative;
+  margin-top: -5px;
+  z-index: 2;
+}
+
+.fan-blades.spinning {
+  animation: spin linear infinite;
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.blade {
+  position: absolute;
+  width: 50px;
+  height: 15px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 25px;
+  top: 50%;
+  left: 50%;
+  transform-origin: 0 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.blade-1 {
+  transform: translate(-50%, -50%) rotate(0deg) translateX(10px);
+}
+
+.blade-2 {
+  transform: translate(-50%, -50%) rotate(90deg) translateX(10px);
+}
+
+.blade-3 {
+  transform: translate(-50%, -50%) rotate(180deg) translateX(10px);
+}
+
+.blade-4 {
+  transform: translate(-50%, -50%) rotate(270deg) translateX(10px);
+}
+
+.fan-center {
+  width: 30px;
+  height: 30px;
+  background: radial-gradient(circle, #555 0%, #333 100%);
+  border-radius: 50%;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 3;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+.fan-center::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 10px;
+  height: 10px;
+  background: #777;
+  border-radius: 50%;
+}
+
+.fan-indicator {
+  margin-top: 15px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #667eea;
+  background: white;
+  padding: 6px 12px;
+  border-radius: 15px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Speed Labels */
+.speed-labels {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 8px;
+  font-size: 12px;
+  color: #999;
+}

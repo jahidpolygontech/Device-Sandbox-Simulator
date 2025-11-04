@@ -1,0 +1,197 @@
+.sidebar {
+  width: 300px;
+  background: white;
+  box-shadow: 2px 0 10px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+}
+
+.sidebar-header {
+  padding: 20px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.sidebar-header h2 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.sidebar-section {
+  padding: 20px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.sidebar-section h3 {
+  margin: 0 0 15px 0;
+  font-size: 18px;
+  color: #333;
+}
+
+.sidebar-section .hint {
+  font-size: 12px;
+  color: #999;
+  margin-top: 10px;
+  text-align: center;
+}
+
+/* Device List */
+.devices-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.device-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  border-radius: 10px;
+  cursor: grab;
+  transition: all 0.3s ease;
+}
+
+.device-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.device-item:active {
+  cursor: grabbing;
+}
+
+.device-icon {
+  font-size: 32px;
+}
+
+.device-label {
+  font-weight: 600;
+  color: #333;
+  font-size: 14px;
+}
+
+/* Presets List */
+.presets-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.preset-wrapper {
+  position: relative;
+}
+
+.preset-item {
+  display: flex;
+  align-items: center;
+  padding: 15px;
+  background: linear-gradient(135deg, #ffeaa7 0%, #fdcb6e 100%);
+  border-radius: 10px;
+  cursor: grab;
+  transition: all 0.3s ease;
+}
+
+.preset-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.preset-item:active {
+  cursor: grabbing;
+}
+
+.preset-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+}
+
+.preset-name {
+  font-weight: 700;
+  color: #333;
+  font-size: 14px;
+}
+
+.preset-devices-count {
+  font-size: 12px;
+  color: #666;
+}
+
+.delete-preset-btn {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  background: rgba(255, 71, 87, 0.9);
+  border: none;
+  border-radius: 50%;
+  width: 28px;
+  height: 28px;
+  font-size: 16px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  z-index: 10;
+}
+
+.delete-preset-btn:hover {
+  background: #ff4757;
+  transform: scale(1.1);
+}
+
+.delete-confirm {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  margin-top: 5px;
+  background: white;
+  padding: 12px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  z-index: 20;
+  min-width: 150px;
+}
+
+.delete-confirm p {
+  margin: 0 0 10px 0;
+  font-size: 13px;
+  color: #333;
+}
+
+.delete-confirm button {
+  padding: 6px 12px;
+  margin-right: 6px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.delete-confirm button:first-of-type {
+  background: #ff4757;
+  color: white;
+}
+
+.delete-confirm button:last-of-type {
+  background: #e0e0e0;
+  color: #333;
+}
+
+.empty-message {
+  text-align: center;
+  color: #999;
+  font-style: italic;
+  padding: 20px 0;
+}
+
+/* Draggable States */
+.draggable {
+  touch-action: none;
+  user-select: none;
+}
